@@ -49,7 +49,9 @@ https://codex.wordpress.org/Function_Reference
 MULTIPLATAFORMA SASS & COMPASS
 http://scout-app.io/classic/
 
-------PLUGINS--------
+
+
+------PLUGINS WP--------
 
 ADVANCED CUSTOM FIELD
 https://wordpress.org/plugins/advanced-custom-fields/
