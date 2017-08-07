@@ -48,11 +48,3 @@ https://codex.wordpress.org/Function_Reference
 
 MULTIPLATAFORMA SASS & COMPASS
 http://scout-app.io/classic/
-
-<!---ÁUDIO------------------------------------------------------->
-
-AULA DE EQUALIZAÇÃO
-https://segredosninjadaequalizacao.club.hotmart.com/beta/login
-
-INFORMAÇÕES SOBRE A PLACA QUAD-CAPTURE
-https://www.roland.com/us/products/quad-capture/
