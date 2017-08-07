@@ -49,7 +49,7 @@ https://codex.wordpress.org/Function_Reference
 MULTIPLATAFORMA SASS & COMPASS
 http://scout-app.io/classic/
 
-<br><br><br>
+<br><br>
 
 ------PLUGINS WP--------
 
