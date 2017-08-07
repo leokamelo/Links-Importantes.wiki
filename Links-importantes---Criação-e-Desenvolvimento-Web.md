@@ -48,3 +48,17 @@ https://codex.wordpress.org/Function_Reference
 
 MULTIPLATAFORMA SASS & COMPASS
 http://scout-app.io/classic/
+
+------PLUGINS--------
+
+ADVANCED CUSTOM FIELD
+https://wordpress.org/plugins/advanced-custom-fields/
+	
+CONTACT FORM 7
+https://br.wordpress.org/plugins/contact-form-7/
+	
+IMPORTADOR DO WORDPRESS
+https://br.wordpress.org/plugins/wordpress-importer/
+
+YOAST SEO
+https://br.wordpress.org/plugins/wordpress-seo/
