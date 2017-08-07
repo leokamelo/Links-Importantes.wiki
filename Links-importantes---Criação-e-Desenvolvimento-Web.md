@@ -7,6 +7,9 @@ https://www.youtube.com/watch?v=eZYwtzDMGE0
 COMPACTAR E DESCOMPACTAR ARQUIVOS MINIFICADOS
 http://herramientas-online.com/comprimir-descomprimir-css.html
 
+EDIÇÃO DE TAMANHO DE IMAGENS
+https://placeholder.com/
+
 MENU SELEÇÃO BOOTSTRAP
 https://silviomoreto.github.io/bootstrap-select/
 
