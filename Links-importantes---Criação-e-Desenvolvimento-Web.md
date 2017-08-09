@@ -67,3 +67,6 @@ https://br.wordpress.org/plugins/wordpress-importer/
 
 YOAST SEO
 https://br.wordpress.org/plugins/wordpress-seo/
+
+COMANDOS PARA INSTALAR DOMÍNIO
+https://easyengine.io/
