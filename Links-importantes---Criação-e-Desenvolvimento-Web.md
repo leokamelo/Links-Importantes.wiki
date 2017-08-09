@@ -78,5 +78,5 @@ COMANDOS PARA INSTALAR DOMÍNIO
 https://easyengine.io/
 
 PAINEIS DE CONTROLE
-https://www.froxlor.org/
+https://www.froxlor.org/<br>
 http://ajenti.org/
