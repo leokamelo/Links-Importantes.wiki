@@ -69,6 +69,11 @@ YOAST SEO
 https://br.wordpress.org/plugins/wordpress-seo/
 
 --------------------------------------------------
+
+<br><br>
+
+------INSTALAÇÃO DE SERVIDOR--------
+
 COMANDOS PARA INSTALAR DOMÍNIO
 https://easyengine.io/
 
