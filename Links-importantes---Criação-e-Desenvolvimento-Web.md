@@ -7,6 +7,9 @@ https://www.youtube.com/watch?v=eZYwtzDMGE0
 COMPACTAR E DESCOMPACTAR ARQUIVOS MINIFICADOS
 http://herramientas-online.com/comprimir-descomprimir-css.html
 
+CRIANDO PORTFOLIO
+https://codepen.io/aanjulena/pen/masAu
+
 EDIÇÃO DE TAMANHO DE IMAGENS
 https://placeholder.com/
 
