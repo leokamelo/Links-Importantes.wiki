@@ -55,6 +55,8 @@ https://codex.wordpress.org/Function_Reference
 MULTIPLATAFORMA SASS & COMPASS
 http://scout-app.io/classic/
 
+ANIMAÇÃO DE ELEMENTOS
+https://daneden.github.io/animate.css/
 <br><br>
 
 ------PLUGINS WP--------
