@@ -62,6 +62,10 @@ ANIMAÇÃO DE ELEMENTOS
 https://daneden.github.io/animate.css/
 <br><br>
 
+BANNER COM VÍDEO
+Full Width Screen Video Background
+https://bootsnipp.com/snippets/featured/ful-screen-video-background
+
 ------PLUGINS WP--------
 
 ADVANCED CUSTOM FIELD
