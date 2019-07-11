@@ -97,3 +97,7 @@ http://ajenti.org/
 ==========APRESENTAÇÃO CORPORATIVA==================
 
 PREZI: https://prezi.com/
+
+============BANCO DE IMAGENS===============
+
+https://enotas.com.br/blog/bancos-de-imagens-gratuitos/#tab-con-13
